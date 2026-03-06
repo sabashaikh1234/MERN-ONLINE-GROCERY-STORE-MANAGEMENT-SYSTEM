@@ -1,0 +1,14 @@
+{
+  "name": "grocery_store",
+  "version": "1.0.0",
+  "description": "The Online Grocery Store Management System is a Full Stack MERN (MongoDB, Express.js, React.js, Node.js) application designed to manage grocery store products efficiently. The system allows users to perform complete CRUD operations on products and provides features such as searching products, filtering by category, filtering by stock availability, and sorting by price.\r This project demonstrates full-stack architecture, RESTful API development, database modeling, and modular frontend component design for managing grocery store inventory.",
+  "main": "index.js",
+  "scripts": {
+    "build": "npm install --prefix backend && npm install --prefix frontend && npm run build --prefix frontend",
+    "start": "npm sun start --prefix backend"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
